@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DelegateTask.cs", "DelegateTask.cs\DelegateTask.cs.csproj", "{04D07044-0501-4274-8FB5-BA440EE6EBCD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{04D07044-0501-4274-8FB5-BA440EE6EBCD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04D07044-0501-4274-8FB5-BA440EE6EBCD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04D07044-0501-4274-8FB5-BA440EE6EBCD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04D07044-0501-4274-8FB5-BA440EE6EBCD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DE4950EC-87C3-4E31-A1FB-BD3C4EBE539E}
+	EndGlobalSection
+EndGlobal
